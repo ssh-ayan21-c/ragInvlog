@@ -1,0 +1,1938 @@
+[
+  {
+    "question_id": "q_atomic_0",
+    "kind": "atomic",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_0",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_atomic_1",
+    "kind": "atomic",
+    "retrieved_id": "R23756669",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_1",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_2",
+    "kind": "atomic",
+    "retrieved_id": "R89254563",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_2",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_3",
+    "kind": "atomic",
+    "retrieved_id": "R22575562",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_3",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_4",
+    "kind": "atomic",
+    "retrieved_id": "R85329037",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_4",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_5",
+    "kind": "atomic",
+    "retrieved_id": "R39587039",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_5",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_6",
+    "kind": "atomic",
+    "retrieved_id": "R10872248",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_6",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_7",
+    "kind": "atomic",
+    "retrieved_id": "R55667651",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_7",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_8",
+    "kind": "atomic",
+    "retrieved_id": "R55176955",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_8",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_9",
+    "kind": "atomic",
+    "retrieved_id": "R22981052",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_9",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_10",
+    "kind": "atomic",
+    "retrieved_id": "R91030736",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_10",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_11",
+    "kind": "atomic",
+    "retrieved_id": "R71662963",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_11",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_12",
+    "kind": "atomic",
+    "retrieved_id": "R20576383",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_12",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_13",
+    "kind": "atomic",
+    "retrieved_id": "R87490893",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_13",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_14",
+    "kind": "atomic",
+    "retrieved_id": "R16150444",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_14",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_15",
+    "kind": "atomic",
+    "retrieved_id": "R20709497",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_15",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_16",
+    "kind": "atomic",
+    "retrieved_id": "R61019678",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_16",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_17",
+    "kind": "atomic",
+    "retrieved_id": "R31831063",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_17",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_18",
+    "kind": "atomic",
+    "retrieved_id": "R99949389",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_18",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_19",
+    "kind": "atomic",
+    "retrieved_id": "R91756179",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_19",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_20",
+    "kind": "atomic",
+    "retrieved_id": "R31931511",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_20",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_21",
+    "kind": "atomic",
+    "retrieved_id": "R95899313",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_21",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_22",
+    "kind": "atomic",
+    "retrieved_id": "R53524491",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_22",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_23",
+    "kind": "atomic",
+    "retrieved_id": "R52339391",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_23",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_24",
+    "kind": "atomic",
+    "retrieved_id": "R38317637",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_24",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_25",
+    "kind": "atomic",
+    "retrieved_id": "R38538251",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_25",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_26",
+    "kind": "atomic",
+    "retrieved_id": "R96282117",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_26",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_27",
+    "kind": "atomic",
+    "retrieved_id": "R28740864",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_27",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_28",
+    "kind": "atomic",
+    "retrieved_id": "R88461803",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_28",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_29",
+    "kind": "atomic",
+    "retrieved_id": "R58586340",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_29",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_30",
+    "kind": "atomic",
+    "retrieved_id": "R22201654",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_30",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_31",
+    "kind": "atomic",
+    "retrieved_id": "R30514014",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_31",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_32",
+    "kind": "atomic",
+    "retrieved_id": "R90048665",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_32",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_33",
+    "kind": "atomic",
+    "retrieved_id": "R89978790",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_33",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_34",
+    "kind": "atomic",
+    "retrieved_id": "R84252722",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_34",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_35",
+    "kind": "atomic",
+    "retrieved_id": "R82070937",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_35",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_36",
+    "kind": "atomic",
+    "retrieved_id": "R24972279",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_36",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_37",
+    "kind": "atomic",
+    "retrieved_id": "R70897765",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_37",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_38",
+    "kind": "atomic",
+    "retrieved_id": "R77187530",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_38",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_39",
+    "kind": "atomic",
+    "retrieved_id": "R93926371",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_39",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_40",
+    "kind": "atomic",
+    "retrieved_id": "R30513739",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_40",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_41",
+    "kind": "atomic",
+    "retrieved_id": "R82394227",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_41",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_42",
+    "kind": "atomic",
+    "retrieved_id": "R75579548",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_42",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_43",
+    "kind": "atomic",
+    "retrieved_id": "R51273847",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_43",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_44",
+    "kind": "atomic",
+    "retrieved_id": "R86149359",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_44",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_45",
+    "kind": "atomic",
+    "retrieved_id": "R19289546",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_45",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_46",
+    "kind": "atomic",
+    "retrieved_id": "R27232410",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_46",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_47",
+    "kind": "atomic",
+    "retrieved_id": "R45575298",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_47",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_48",
+    "kind": "atomic",
+    "retrieved_id": "R38427073",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_48",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_49",
+    "kind": "atomic",
+    "retrieved_id": "R51837852",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_49",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_50",
+    "kind": "atomic",
+    "retrieved_id": "R68800797",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_50",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_51",
+    "kind": "atomic",
+    "retrieved_id": "R43273328",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_51",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_52",
+    "kind": "atomic",
+    "retrieved_id": "R12823170",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_52",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_53",
+    "kind": "atomic",
+    "retrieved_id": "R88979095",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_53",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_54",
+    "kind": "atomic",
+    "retrieved_id": "R94705205",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_54",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_55",
+    "kind": "atomic",
+    "retrieved_id": "R14216175",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_55",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_56",
+    "kind": "atomic",
+    "retrieved_id": "R47376585",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_56",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_57",
+    "kind": "atomic",
+    "retrieved_id": "R82374753",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_57",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_58",
+    "kind": "atomic",
+    "retrieved_id": "R42614537",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_58",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_59",
+    "kind": "atomic",
+    "retrieved_id": "R35556386",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_59",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_60",
+    "kind": "atomic",
+    "retrieved_id": "R57553014",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_60",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_61",
+    "kind": "atomic",
+    "retrieved_id": "R17270733",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_61",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_62",
+    "kind": "atomic",
+    "retrieved_id": "R18135295",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_62",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_63",
+    "kind": "atomic",
+    "retrieved_id": "R24665841",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_63",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_64",
+    "kind": "atomic",
+    "retrieved_id": "R81979055",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_64",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_65",
+    "kind": "atomic",
+    "retrieved_id": "R34627347",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_65",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_66",
+    "kind": "atomic",
+    "retrieved_id": "R20117988",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_66",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_67",
+    "kind": "atomic",
+    "retrieved_id": "R16789850",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_67",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_68",
+    "kind": "atomic",
+    "retrieved_id": "R22517517",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_68",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_69",
+    "kind": "atomic",
+    "retrieved_id": "R75181648",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_69",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_70",
+    "kind": "atomic",
+    "retrieved_id": "R17869910",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_70",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_71",
+    "kind": "atomic",
+    "retrieved_id": "R62401521",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_71",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_72",
+    "kind": "atomic",
+    "retrieved_id": "R48285503",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_72",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_73",
+    "kind": "atomic",
+    "retrieved_id": "R30776478",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_73",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_74",
+    "kind": "atomic",
+    "retrieved_id": "R17849494",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_74",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_75",
+    "kind": "atomic",
+    "retrieved_id": "R52091325",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_75",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_76",
+    "kind": "atomic",
+    "retrieved_id": "R77491435",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_76",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_77",
+    "kind": "atomic",
+    "retrieved_id": "R78159587",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_77",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_78",
+    "kind": "atomic",
+    "retrieved_id": "R19196777",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_78",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_79",
+    "kind": "atomic",
+    "retrieved_id": "R64193837",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_79",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_80",
+    "kind": "atomic",
+    "retrieved_id": "R87701200",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_80",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_81",
+    "kind": "atomic",
+    "retrieved_id": "R66267415",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_81",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_82",
+    "kind": "atomic",
+    "retrieved_id": "R44999379",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_82",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_83",
+    "kind": "atomic",
+    "retrieved_id": "R42035886",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_83",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_84",
+    "kind": "atomic",
+    "retrieved_id": "R96637649",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_84",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_85",
+    "kind": "atomic",
+    "retrieved_id": "R19736572",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_85",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_86",
+    "kind": "atomic",
+    "retrieved_id": "R19832887",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_86",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_87",
+    "kind": "atomic",
+    "retrieved_id": "R27778019",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_87",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_88",
+    "kind": "atomic",
+    "retrieved_id": "R59597086",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_88",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_89",
+    "kind": "atomic",
+    "retrieved_id": "R82909480",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_89",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_90",
+    "kind": "atomic",
+    "retrieved_id": "R99639081",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_90",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_91",
+    "kind": "atomic",
+    "retrieved_id": "R28024248",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_91",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_92",
+    "kind": "atomic",
+    "retrieved_id": "R84252420",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_92",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_93",
+    "kind": "atomic",
+    "retrieved_id": "R91178885",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_93",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_94",
+    "kind": "atomic",
+    "retrieved_id": "R37326368",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_94",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_95",
+    "kind": "atomic",
+    "retrieved_id": "R77834855",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_95",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_96",
+    "kind": "atomic",
+    "retrieved_id": "R22388090",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_96",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_97",
+    "kind": "atomic",
+    "retrieved_id": "R15917225",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_97",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_98",
+    "kind": "atomic",
+    "retrieved_id": "R95511909",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_98",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_atomic_99",
+    "kind": "atomic",
+    "retrieved_id": "R84045292",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_pronoun_99",
+    "kind": "pronoun",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": false,
+    "llm_answer": null,
+    "correct_answer": false
+  },
+  {
+    "question_id": "q_agg_0",
+    "kind": "aggregate",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_agg_1",
+    "kind": "aggregate",
+    "retrieved_id": "R30514014",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_agg_2",
+    "kind": "aggregate",
+    "retrieved_id": "R35556386",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_agg_3",
+    "kind": "aggregate",
+    "retrieved_id": "R99639081",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_agg_4",
+    "kind": "aggregate",
+    "retrieved_id": "R56397338",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_agg_5",
+    "kind": "aggregate",
+    "retrieved_id": "R94120751",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_agg_6",
+    "kind": "aggregate",
+    "retrieved_id": "R51870192",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_agg_7",
+    "kind": "aggregate",
+    "retrieved_id": "R47111151",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_agg_8",
+    "kind": "aggregate",
+    "retrieved_id": "R67985905",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_agg_9",
+    "kind": "aggregate",
+    "retrieved_id": "R71115319",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_agg_10",
+    "kind": "aggregate",
+    "retrieved_id": "R49625201",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_agg_11",
+    "kind": "aggregate",
+    "retrieved_id": "R59731689",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_0",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_1",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_2",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_3",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_4",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_5",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_6",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_7",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_8",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_9",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_10",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_11",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_12",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_13",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_14",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_15",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_16",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_17",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_18",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_19",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_20",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_21",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_22",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_23",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_24",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_25",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_26",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_27",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_28",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  },
+  {
+    "question_id": "q_fixed_29",
+    "kind": "fixed",
+    "retrieved_id": "R46913810",
+    "correct_retrieval": true,
+    "llm_answer": null,
+    "correct_answer": true
+  }
+]

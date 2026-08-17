@@ -1,0 +1,2802 @@
+[
+  {
+    "date": "01 January",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R46913810",
+    "stock_level": 1050
+  },
+  {
+    "date": "02 January",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R23756669",
+    "stock_level": 1150
+  },
+  {
+    "date": "03 January",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R89254563",
+    "stock_level": 1200
+  },
+  {
+    "date": "04 January",
+    "supplier": "Delta Inc",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R22575562",
+    "stock_level": 1250
+  },
+  {
+    "date": "05 January",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R85329037",
+    "stock_level": 1350
+  },
+  {
+    "date": "06 January",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R39587039",
+    "stock_level": 1300
+  },
+  {
+    "date": "07 January",
+    "supplier": "Delta Inc",
+    "quantity": 450,
+    "direction": "out",
+    "record_id": "R10872248",
+    "stock_level": 850
+  },
+  {
+    "date": "08 January",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R55667651",
+    "stock_level": 800
+  },
+  {
+    "date": "09 January",
+    "supplier": "Omega Logistics",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R55176955",
+    "stock_level": 900
+  },
+  {
+    "date": "10 January",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R22981052",
+    "stock_level": 850
+  },
+  {
+    "date": "11 January",
+    "supplier": "Omega Logistics",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R91030736",
+    "stock_level": 750
+  },
+  {
+    "date": "12 January",
+    "supplier": "Omega Logistics",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R71662963",
+    "stock_level": 850
+  },
+  {
+    "date": "13 January",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R20576383",
+    "stock_level": 800
+  },
+  {
+    "date": "14 January",
+    "supplier": "Meridian Supplies",
+    "quantity": 150,
+    "direction": "out",
+    "record_id": "R87490893",
+    "stock_level": 650
+  },
+  {
+    "date": "15 January",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R16150444",
+    "stock_level": 700
+  },
+  {
+    "date": "16 January",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R20709497",
+    "stock_level": 600
+  },
+  {
+    "date": "17 January",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R61019678",
+    "stock_level": 700
+  },
+  {
+    "date": "18 January",
+    "supplier": "Omega Logistics",
+    "quantity": 200,
+    "direction": "out",
+    "record_id": "R31831063",
+    "stock_level": 500
+  },
+  {
+    "date": "19 January",
+    "supplier": "Omega Logistics",
+    "quantity": 150,
+    "direction": "in",
+    "record_id": "R99949389",
+    "stock_level": 650
+  },
+  {
+    "date": "20 January",
+    "supplier": "Omega Logistics",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R91756179",
+    "stock_level": 700
+  },
+  {
+    "date": "21 January",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R31931511",
+    "stock_level": 800
+  },
+  {
+    "date": "22 January",
+    "supplier": "Delta Inc",
+    "quantity": 200,
+    "direction": "out",
+    "record_id": "R95899313",
+    "stock_level": 600
+  },
+  {
+    "date": "23 January",
+    "supplier": "Alpha Corp",
+    "quantity": 450,
+    "direction": "in",
+    "record_id": "R53524491",
+    "stock_level": 1050
+  },
+  {
+    "date": "24 January",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R52339391",
+    "stock_level": 1150
+  },
+  {
+    "date": "25 January",
+    "supplier": "Delta Inc",
+    "quantity": 150,
+    "direction": "in",
+    "record_id": "R38317637",
+    "stock_level": 1300
+  },
+  {
+    "date": "26 January",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R38538251",
+    "stock_level": 1250
+  },
+  {
+    "date": "27 January",
+    "supplier": "Alpha Corp",
+    "quantity": 200,
+    "direction": "out",
+    "record_id": "R96282117",
+    "stock_level": 1050
+  },
+  {
+    "date": "28 January",
+    "supplier": "Delta Inc",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R28740864",
+    "stock_level": 950
+  },
+  {
+    "date": "29 January",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R88461803",
+    "stock_level": 900
+  },
+  {
+    "date": "30 January",
+    "supplier": "Delta Inc",
+    "quantity": 450,
+    "direction": "out",
+    "record_id": "R58586340",
+    "stock_level": 450
+  },
+  {
+    "date": "31 January",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R22201654",
+    "stock_level": 350
+  },
+  {
+    "date": "01 February",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R30514014",
+    "stock_level": 450
+  },
+  {
+    "date": "02 February",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R90048665",
+    "stock_level": 350
+  },
+  {
+    "date": "03 February",
+    "supplier": "Meridian Supplies",
+    "quantity": 200,
+    "direction": "out",
+    "record_id": "R89978790",
+    "stock_level": 150
+  },
+  {
+    "date": "04 February",
+    "supplier": "Delta Inc",
+    "quantity": 75,
+    "direction": "out",
+    "record_id": "R84252722",
+    "stock_level": 75
+  },
+  {
+    "date": "05 February",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R82070937",
+    "stock_level": 125
+  },
+  {
+    "date": "06 February",
+    "supplier": "Omega Logistics",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R24972279",
+    "stock_level": 25
+  },
+  {
+    "date": "07 February",
+    "supplier": "Omega Logistics",
+    "quantity": 200,
+    "direction": "in",
+    "record_id": "R70897765",
+    "stock_level": 225
+  },
+  {
+    "date": "08 February",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R77187530",
+    "stock_level": 175
+  },
+  {
+    "date": "09 February",
+    "supplier": "Alpha Corp",
+    "quantity": 450,
+    "direction": "in",
+    "record_id": "R93926371",
+    "stock_level": 625
+  },
+  {
+    "date": "10 February",
+    "supplier": "Omega Logistics",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R30513739",
+    "stock_level": 725
+  },
+  {
+    "date": "11 February",
+    "supplier": "Omega Logistics",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R82394227",
+    "stock_level": 825
+  },
+  {
+    "date": "12 February",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R75579548",
+    "stock_level": 775
+  },
+  {
+    "date": "13 February",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R51273847",
+    "stock_level": 725
+  },
+  {
+    "date": "14 February",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R86149359",
+    "stock_level": 775
+  },
+  {
+    "date": "15 February",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R19289546",
+    "stock_level": 725
+  },
+  {
+    "date": "16 February",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R27232410",
+    "stock_level": 825
+  },
+  {
+    "date": "17 February",
+    "supplier": "Alpha Corp",
+    "quantity": 200,
+    "direction": "in",
+    "record_id": "R45575298",
+    "stock_level": 1025
+  },
+  {
+    "date": "18 February",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R38427073",
+    "stock_level": 925
+  },
+  {
+    "date": "19 February",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R51837852",
+    "stock_level": 1025
+  },
+  {
+    "date": "20 February",
+    "supplier": "Delta Inc",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R68800797",
+    "stock_level": 975
+  },
+  {
+    "date": "21 February",
+    "supplier": "Meridian Supplies",
+    "quantity": 200,
+    "direction": "in",
+    "record_id": "R43273328",
+    "stock_level": 1175
+  },
+  {
+    "date": "22 February",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R12823170",
+    "stock_level": 1125
+  },
+  {
+    "date": "23 February",
+    "supplier": "Meridian Supplies",
+    "quantity": 450,
+    "direction": "in",
+    "record_id": "R88979095",
+    "stock_level": 1575
+  },
+  {
+    "date": "24 February",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R94705205",
+    "stock_level": 1625
+  },
+  {
+    "date": "25 February",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R14216175",
+    "stock_level": 1725
+  },
+  {
+    "date": "26 February",
+    "supplier": "Omega Logistics",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R47376585",
+    "stock_level": 1775
+  },
+  {
+    "date": "27 February",
+    "supplier": "Alpha Corp",
+    "quantity": 200,
+    "direction": "in",
+    "record_id": "R82374753",
+    "stock_level": 1975
+  },
+  {
+    "date": "28 February",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R42614537",
+    "stock_level": 1925
+  },
+  {
+    "date": "01 March",
+    "supplier": "Delta Inc",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R35556386",
+    "stock_level": 1825
+  },
+  {
+    "date": "02 March",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R57553014",
+    "stock_level": 1775
+  },
+  {
+    "date": "03 March",
+    "supplier": "Delta Inc",
+    "quantity": 200,
+    "direction": "out",
+    "record_id": "R17270733",
+    "stock_level": 1575
+  },
+  {
+    "date": "04 March",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R18135295",
+    "stock_level": 1625
+  },
+  {
+    "date": "05 March",
+    "supplier": "Delta Inc",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R24665841",
+    "stock_level": 1575
+  },
+  {
+    "date": "06 March",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R81979055",
+    "stock_level": 1675
+  },
+  {
+    "date": "07 March",
+    "supplier": "Delta Inc",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R34627347",
+    "stock_level": 1575
+  },
+  {
+    "date": "08 March",
+    "supplier": "Omega Logistics",
+    "quantity": 200,
+    "direction": "in",
+    "record_id": "R20117988",
+    "stock_level": 1775
+  },
+  {
+    "date": "09 March",
+    "supplier": "Delta Inc",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R16789850",
+    "stock_level": 1875
+  },
+  {
+    "date": "10 March",
+    "supplier": "Alpha Corp",
+    "quantity": 450,
+    "direction": "in",
+    "record_id": "R22517517",
+    "stock_level": 2325
+  },
+  {
+    "date": "11 March",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R75181648",
+    "stock_level": 2225
+  },
+  {
+    "date": "12 March",
+    "supplier": "Delta Inc",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R17869910",
+    "stock_level": 2125
+  },
+  {
+    "date": "13 March",
+    "supplier": "Alpha Corp",
+    "quantity": 200,
+    "direction": "in",
+    "record_id": "R62401521",
+    "stock_level": 2325
+  },
+  {
+    "date": "14 March",
+    "supplier": "Omega Logistics",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R48285503",
+    "stock_level": 2225
+  },
+  {
+    "date": "15 March",
+    "supplier": "Delta Inc",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R30776478",
+    "stock_level": 2175
+  },
+  {
+    "date": "16 March",
+    "supplier": "Alpha Corp",
+    "quantity": 150,
+    "direction": "in",
+    "record_id": "R17849494",
+    "stock_level": 2325
+  },
+  {
+    "date": "17 March",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R52091325",
+    "stock_level": 2375
+  },
+  {
+    "date": "18 March",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R77491435",
+    "stock_level": 2325
+  },
+  {
+    "date": "19 March",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R78159587",
+    "stock_level": 2425
+  },
+  {
+    "date": "20 March",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R19196777",
+    "stock_level": 2525
+  },
+  {
+    "date": "21 March",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R64193837",
+    "stock_level": 2575
+  },
+  {
+    "date": "22 March",
+    "supplier": "Meridian Supplies",
+    "quantity": 450,
+    "direction": "in",
+    "record_id": "R87701200",
+    "stock_level": 3025
+  },
+  {
+    "date": "23 March",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R66267415",
+    "stock_level": 3075
+  },
+  {
+    "date": "24 March",
+    "supplier": "Alpha Corp",
+    "quantity": 450,
+    "direction": "out",
+    "record_id": "R44999379",
+    "stock_level": 2625
+  },
+  {
+    "date": "25 March",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R42035886",
+    "stock_level": 2575
+  },
+  {
+    "date": "26 March",
+    "supplier": "Omega Logistics",
+    "quantity": 200,
+    "direction": "in",
+    "record_id": "R96637649",
+    "stock_level": 2775
+  },
+  {
+    "date": "27 March",
+    "supplier": "Omega Logistics",
+    "quantity": 200,
+    "direction": "out",
+    "record_id": "R19736572",
+    "stock_level": 2575
+  },
+  {
+    "date": "28 March",
+    "supplier": "Meridian Supplies",
+    "quantity": 200,
+    "direction": "in",
+    "record_id": "R19832887",
+    "stock_level": 2775
+  },
+  {
+    "date": "29 March",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R27778019",
+    "stock_level": 2675
+  },
+  {
+    "date": "30 March",
+    "supplier": "Omega Logistics",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R59597086",
+    "stock_level": 2725
+  },
+  {
+    "date": "31 March",
+    "supplier": "Omega Logistics",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R82909480",
+    "stock_level": 2625
+  },
+  {
+    "date": "01 April",
+    "supplier": "Alpha Corp",
+    "quantity": 150,
+    "direction": "in",
+    "record_id": "R99639081",
+    "stock_level": 2775
+  },
+  {
+    "date": "02 April",
+    "supplier": "Meridian Supplies",
+    "quantity": 150,
+    "direction": "in",
+    "record_id": "R28024248",
+    "stock_level": 2925
+  },
+  {
+    "date": "03 April",
+    "supplier": "Omega Logistics",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R84252420",
+    "stock_level": 2975
+  },
+  {
+    "date": "04 April",
+    "supplier": "Alpha Corp",
+    "quantity": 150,
+    "direction": "out",
+    "record_id": "R91178885",
+    "stock_level": 2825
+  },
+  {
+    "date": "05 April",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R37326368",
+    "stock_level": 2775
+  },
+  {
+    "date": "06 April",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R77834855",
+    "stock_level": 2725
+  },
+  {
+    "date": "07 April",
+    "supplier": "Delta Inc",
+    "quantity": 150,
+    "direction": "in",
+    "record_id": "R22388090",
+    "stock_level": 2875
+  },
+  {
+    "date": "08 April",
+    "supplier": "Alpha Corp",
+    "quantity": 200,
+    "direction": "out",
+    "record_id": "R15917225",
+    "stock_level": 2675
+  },
+  {
+    "date": "09 April",
+    "supplier": "Meridian Supplies",
+    "quantity": 150,
+    "direction": "in",
+    "record_id": "R95511909",
+    "stock_level": 2825
+  },
+  {
+    "date": "10 April",
+    "supplier": "Omega Logistics",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R84045292",
+    "stock_level": 2725
+  },
+  {
+    "date": "11 April",
+    "supplier": "Alpha Corp",
+    "quantity": 200,
+    "direction": "in",
+    "record_id": "R25015458",
+    "stock_level": 2925
+  },
+  {
+    "date": "12 April",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R83227889",
+    "stock_level": 2975
+  },
+  {
+    "date": "13 April",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R88183110",
+    "stock_level": 2875
+  },
+  {
+    "date": "14 April",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R27105448",
+    "stock_level": 2775
+  },
+  {
+    "date": "15 April",
+    "supplier": "Meridian Supplies",
+    "quantity": 150,
+    "direction": "out",
+    "record_id": "R15354599",
+    "stock_level": 2625
+  },
+  {
+    "date": "16 April",
+    "supplier": "Omega Logistics",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R99514287",
+    "stock_level": 2725
+  },
+  {
+    "date": "17 April",
+    "supplier": "Meridian Supplies",
+    "quantity": 150,
+    "direction": "out",
+    "record_id": "R93303777",
+    "stock_level": 2575
+  },
+  {
+    "date": "18 April",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R31810617",
+    "stock_level": 2675
+  },
+  {
+    "date": "19 April",
+    "supplier": "Alpha Corp",
+    "quantity": 200,
+    "direction": "in",
+    "record_id": "R34073380",
+    "stock_level": 2875
+  },
+  {
+    "date": "20 April",
+    "supplier": "Alpha Corp",
+    "quantity": 150,
+    "direction": "out",
+    "record_id": "R99913412",
+    "stock_level": 2725
+  },
+  {
+    "date": "21 April",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R45810056",
+    "stock_level": 2825
+  },
+  {
+    "date": "22 April",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R61343880",
+    "stock_level": 2925
+  },
+  {
+    "date": "23 April",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R39854548",
+    "stock_level": 2825
+  },
+  {
+    "date": "24 April",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R56930359",
+    "stock_level": 2725
+  },
+  {
+    "date": "25 April",
+    "supplier": "Omega Logistics",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R39920292",
+    "stock_level": 2825
+  },
+  {
+    "date": "26 April",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R63481198",
+    "stock_level": 2875
+  },
+  {
+    "date": "27 April",
+    "supplier": "Omega Logistics",
+    "quantity": 150,
+    "direction": "in",
+    "record_id": "R47463522",
+    "stock_level": 3025
+  },
+  {
+    "date": "28 April",
+    "supplier": "Omega Logistics",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R81969657",
+    "stock_level": 2975
+  },
+  {
+    "date": "29 April",
+    "supplier": "Omega Logistics",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R45059710",
+    "stock_level": 3025
+  },
+  {
+    "date": "30 April",
+    "supplier": "Alpha Corp",
+    "quantity": 450,
+    "direction": "out",
+    "record_id": "R15134794",
+    "stock_level": 2575
+  },
+  {
+    "date": "01 May",
+    "supplier": "Meridian Supplies",
+    "quantity": 450,
+    "direction": "out",
+    "record_id": "R56397338",
+    "stock_level": 2125
+  },
+  {
+    "date": "02 May",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R68571795",
+    "stock_level": 2025
+  },
+  {
+    "date": "03 May",
+    "supplier": "Meridian Supplies",
+    "quantity": 450,
+    "direction": "in",
+    "record_id": "R61700055",
+    "stock_level": 2475
+  },
+  {
+    "date": "04 May",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R15957459",
+    "stock_level": 2375
+  },
+  {
+    "date": "05 May",
+    "supplier": "Alpha Corp",
+    "quantity": 200,
+    "direction": "in",
+    "record_id": "R79782527",
+    "stock_level": 2575
+  },
+  {
+    "date": "06 May",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R58884978",
+    "stock_level": 2625
+  },
+  {
+    "date": "07 May",
+    "supplier": "Delta Inc",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R93638503",
+    "stock_level": 2575
+  },
+  {
+    "date": "08 May",
+    "supplier": "Omega Logistics",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R50308572",
+    "stock_level": 2625
+  },
+  {
+    "date": "09 May",
+    "supplier": "Meridian Supplies",
+    "quantity": 150,
+    "direction": "out",
+    "record_id": "R53779528",
+    "stock_level": 2475
+  },
+  {
+    "date": "10 May",
+    "supplier": "Delta Inc",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R84411983",
+    "stock_level": 2425
+  },
+  {
+    "date": "11 May",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R99245317",
+    "stock_level": 2325
+  },
+  {
+    "date": "12 May",
+    "supplier": "Delta Inc",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R92613013",
+    "stock_level": 2375
+  },
+  {
+    "date": "13 May",
+    "supplier": "Meridian Supplies",
+    "quantity": 150,
+    "direction": "out",
+    "record_id": "R83542887",
+    "stock_level": 2225
+  },
+  {
+    "date": "14 May",
+    "supplier": "Meridian Supplies",
+    "quantity": 150,
+    "direction": "out",
+    "record_id": "R38210242",
+    "stock_level": 2075
+  },
+  {
+    "date": "15 May",
+    "supplier": "Delta Inc",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R72409658",
+    "stock_level": 1975
+  },
+  {
+    "date": "16 May",
+    "supplier": "Delta Inc",
+    "quantity": 200,
+    "direction": "in",
+    "record_id": "R78608612",
+    "stock_level": 2175
+  },
+  {
+    "date": "17 May",
+    "supplier": "Delta Inc",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R98429450",
+    "stock_level": 2275
+  },
+  {
+    "date": "18 May",
+    "supplier": "Meridian Supplies",
+    "quantity": 150,
+    "direction": "out",
+    "record_id": "R22534217",
+    "stock_level": 2125
+  },
+  {
+    "date": "19 May",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R40150759",
+    "stock_level": 2075
+  },
+  {
+    "date": "20 May",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R16202700",
+    "stock_level": 2175
+  },
+  {
+    "date": "21 May",
+    "supplier": "Alpha Corp",
+    "quantity": 200,
+    "direction": "in",
+    "record_id": "R71124923",
+    "stock_level": 2375
+  },
+  {
+    "date": "22 May",
+    "supplier": "Delta Inc",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R61536717",
+    "stock_level": 2425
+  },
+  {
+    "date": "23 May",
+    "supplier": "Delta Inc",
+    "quantity": 200,
+    "direction": "in",
+    "record_id": "R29806690",
+    "stock_level": 2625
+  },
+  {
+    "date": "24 May",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R24305904",
+    "stock_level": 2675
+  },
+  {
+    "date": "25 May",
+    "supplier": "Delta Inc",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R79519112",
+    "stock_level": 2775
+  },
+  {
+    "date": "26 May",
+    "supplier": "Delta Inc",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R26288475",
+    "stock_level": 2825
+  },
+  {
+    "date": "27 May",
+    "supplier": "Delta Inc",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R99600766",
+    "stock_level": 2725
+  },
+  {
+    "date": "28 May",
+    "supplier": "Meridian Supplies",
+    "quantity": 450,
+    "direction": "out",
+    "record_id": "R69401199",
+    "stock_level": 2275
+  },
+  {
+    "date": "29 May",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R83534128",
+    "stock_level": 2175
+  },
+  {
+    "date": "30 May",
+    "supplier": "Delta Inc",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R70407340",
+    "stock_level": 2075
+  },
+  {
+    "date": "31 May",
+    "supplier": "Omega Logistics",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R95585469",
+    "stock_level": 2175
+  },
+  {
+    "date": "01 June",
+    "supplier": "Omega Logistics",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R94120751",
+    "stock_level": 2075
+  },
+  {
+    "date": "02 June",
+    "supplier": "Alpha Corp",
+    "quantity": 150,
+    "direction": "out",
+    "record_id": "R20399639",
+    "stock_level": 1925
+  },
+  {
+    "date": "03 June",
+    "supplier": "Alpha Corp",
+    "quantity": 150,
+    "direction": "in",
+    "record_id": "R46468984",
+    "stock_level": 2075
+  },
+  {
+    "date": "04 June",
+    "supplier": "Omega Logistics",
+    "quantity": 150,
+    "direction": "in",
+    "record_id": "R28572252",
+    "stock_level": 2225
+  },
+  {
+    "date": "05 June",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R30509175",
+    "stock_level": 2125
+  },
+  {
+    "date": "06 June",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R65682626",
+    "stock_level": 2225
+  },
+  {
+    "date": "07 June",
+    "supplier": "Delta Inc",
+    "quantity": 150,
+    "direction": "out",
+    "record_id": "R65804273",
+    "stock_level": 2075
+  },
+  {
+    "date": "08 June",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R62274692",
+    "stock_level": 1975
+  },
+  {
+    "date": "09 June",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R87267850",
+    "stock_level": 2025
+  },
+  {
+    "date": "10 June",
+    "supplier": "Delta Inc",
+    "quantity": 200,
+    "direction": "in",
+    "record_id": "R57212267",
+    "stock_level": 2225
+  },
+  {
+    "date": "11 June",
+    "supplier": "Omega Logistics",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R66240084",
+    "stock_level": 2125
+  },
+  {
+    "date": "12 June",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R75529051",
+    "stock_level": 2175
+  },
+  {
+    "date": "13 June",
+    "supplier": "Alpha Corp",
+    "quantity": 150,
+    "direction": "out",
+    "record_id": "R75181765",
+    "stock_level": 2025
+  },
+  {
+    "date": "14 June",
+    "supplier": "Meridian Supplies",
+    "quantity": 200,
+    "direction": "out",
+    "record_id": "R99774697",
+    "stock_level": 1825
+  },
+  {
+    "date": "15 June",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R32151928",
+    "stock_level": 1725
+  },
+  {
+    "date": "16 June",
+    "supplier": "Delta Inc",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R62884503",
+    "stock_level": 1825
+  },
+  {
+    "date": "17 June",
+    "supplier": "Meridian Supplies",
+    "quantity": 450,
+    "direction": "in",
+    "record_id": "R21267237",
+    "stock_level": 2275
+  },
+  {
+    "date": "18 June",
+    "supplier": "Alpha Corp",
+    "quantity": 200,
+    "direction": "in",
+    "record_id": "R71968116",
+    "stock_level": 2475
+  },
+  {
+    "date": "19 June",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R60882459",
+    "stock_level": 2425
+  },
+  {
+    "date": "20 June",
+    "supplier": "Omega Logistics",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R53868501",
+    "stock_level": 2325
+  },
+  {
+    "date": "21 June",
+    "supplier": "Omega Logistics",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R47346970",
+    "stock_level": 2225
+  },
+  {
+    "date": "22 June",
+    "supplier": "Delta Inc",
+    "quantity": 150,
+    "direction": "in",
+    "record_id": "R73123515",
+    "stock_level": 2375
+  },
+  {
+    "date": "23 June",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R56970882",
+    "stock_level": 2425
+  },
+  {
+    "date": "24 June",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R97477029",
+    "stock_level": 2475
+  },
+  {
+    "date": "25 June",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R43189803",
+    "stock_level": 2575
+  },
+  {
+    "date": "26 June",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R93394260",
+    "stock_level": 2675
+  },
+  {
+    "date": "27 June",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R73560289",
+    "stock_level": 2775
+  },
+  {
+    "date": "28 June",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R72415804",
+    "stock_level": 2825
+  },
+  {
+    "date": "29 June",
+    "supplier": "Alpha Corp",
+    "quantity": 150,
+    "direction": "out",
+    "record_id": "R32520277",
+    "stock_level": 2675
+  },
+  {
+    "date": "30 June",
+    "supplier": "Meridian Supplies",
+    "quantity": 450,
+    "direction": "in",
+    "record_id": "R31980274",
+    "stock_level": 3125
+  },
+  {
+    "date": "01 July",
+    "supplier": "Omega Logistics",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R51870192",
+    "stock_level": 3175
+  },
+  {
+    "date": "02 July",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R63238057",
+    "stock_level": 3125
+  },
+  {
+    "date": "03 July",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R89470029",
+    "stock_level": 3225
+  },
+  {
+    "date": "04 July",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R23676961",
+    "stock_level": 3325
+  },
+  {
+    "date": "05 July",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R90585882",
+    "stock_level": 3225
+  },
+  {
+    "date": "06 July",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R56600900",
+    "stock_level": 3325
+  },
+  {
+    "date": "07 July",
+    "supplier": "Meridian Supplies",
+    "quantity": 200,
+    "direction": "out",
+    "record_id": "R19255216",
+    "stock_level": 3125
+  },
+  {
+    "date": "08 July",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R11698142",
+    "stock_level": 3075
+  },
+  {
+    "date": "09 July",
+    "supplier": "Delta Inc",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R24165187",
+    "stock_level": 2975
+  },
+  {
+    "date": "10 July",
+    "supplier": "Delta Inc",
+    "quantity": 150,
+    "direction": "out",
+    "record_id": "R30534124",
+    "stock_level": 2825
+  },
+  {
+    "date": "11 July",
+    "supplier": "Delta Inc",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R92666356",
+    "stock_level": 2725
+  },
+  {
+    "date": "12 July",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R72394301",
+    "stock_level": 2625
+  },
+  {
+    "date": "13 July",
+    "supplier": "Delta Inc",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R53258988",
+    "stock_level": 2525
+  },
+  {
+    "date": "14 July",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R47437115",
+    "stock_level": 2625
+  },
+  {
+    "date": "15 July",
+    "supplier": "Delta Inc",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R86483924",
+    "stock_level": 2525
+  },
+  {
+    "date": "16 July",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R55150390",
+    "stock_level": 2475
+  },
+  {
+    "date": "17 July",
+    "supplier": "Meridian Supplies",
+    "quantity": 200,
+    "direction": "out",
+    "record_id": "R34406132",
+    "stock_level": 2275
+  },
+  {
+    "date": "18 July",
+    "supplier": "Delta Inc",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R44675473",
+    "stock_level": 2175
+  },
+  {
+    "date": "19 July",
+    "supplier": "Omega Logistics",
+    "quantity": 150,
+    "direction": "out",
+    "record_id": "R84597009",
+    "stock_level": 2025
+  },
+  {
+    "date": "20 July",
+    "supplier": "Meridian Supplies",
+    "quantity": 450,
+    "direction": "in",
+    "record_id": "R21490777",
+    "stock_level": 2475
+  },
+  {
+    "date": "21 July",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R75575808",
+    "stock_level": 2425
+  },
+  {
+    "date": "22 July",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R73900135",
+    "stock_level": 2525
+  },
+  {
+    "date": "23 July",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R70152969",
+    "stock_level": 2475
+  },
+  {
+    "date": "24 July",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R39742165",
+    "stock_level": 2425
+  },
+  {
+    "date": "25 July",
+    "supplier": "Delta Inc",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R51098277",
+    "stock_level": 2475
+  },
+  {
+    "date": "26 July",
+    "supplier": "Alpha Corp",
+    "quantity": 450,
+    "direction": "out",
+    "record_id": "R73519947",
+    "stock_level": 2025
+  },
+  {
+    "date": "27 July",
+    "supplier": "Meridian Supplies",
+    "quantity": 450,
+    "direction": "out",
+    "record_id": "R67110154",
+    "stock_level": 1575
+  },
+  {
+    "date": "28 July",
+    "supplier": "Alpha Corp",
+    "quantity": 450,
+    "direction": "out",
+    "record_id": "R57219209",
+    "stock_level": 1125
+  },
+  {
+    "date": "29 July",
+    "supplier": "Alpha Corp",
+    "quantity": 200,
+    "direction": "out",
+    "record_id": "R51154241",
+    "stock_level": 925
+  },
+  {
+    "date": "30 July",
+    "supplier": "Omega Logistics",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R35848226",
+    "stock_level": 1025
+  },
+  {
+    "date": "31 July",
+    "supplier": "Omega Logistics",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R35708194",
+    "stock_level": 1075
+  },
+  {
+    "date": "01 August",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R47111151",
+    "stock_level": 1025
+  },
+  {
+    "date": "02 August",
+    "supplier": "Alpha Corp",
+    "quantity": 450,
+    "direction": "out",
+    "record_id": "R23492385",
+    "stock_level": 575
+  },
+  {
+    "date": "03 August",
+    "supplier": "Alpha Corp",
+    "quantity": 150,
+    "direction": "in",
+    "record_id": "R58436637",
+    "stock_level": 725
+  },
+  {
+    "date": "04 August",
+    "supplier": "Alpha Corp",
+    "quantity": 150,
+    "direction": "in",
+    "record_id": "R81690398",
+    "stock_level": 875
+  },
+  {
+    "date": "05 August",
+    "supplier": "Alpha Corp",
+    "quantity": 150,
+    "direction": "in",
+    "record_id": "R17318358",
+    "stock_level": 1025
+  },
+  {
+    "date": "06 August",
+    "supplier": "Meridian Supplies",
+    "quantity": 150,
+    "direction": "in",
+    "record_id": "R95613415",
+    "stock_level": 1175
+  },
+  {
+    "date": "07 August",
+    "supplier": "Delta Inc",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R87049595",
+    "stock_level": 1225
+  },
+  {
+    "date": "08 August",
+    "supplier": "Omega Logistics",
+    "quantity": 200,
+    "direction": "out",
+    "record_id": "R69118721",
+    "stock_level": 1025
+  },
+  {
+    "date": "09 August",
+    "supplier": "Omega Logistics",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R43887075",
+    "stock_level": 1125
+  },
+  {
+    "date": "10 August",
+    "supplier": "Delta Inc",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R63782042",
+    "stock_level": 1175
+  },
+  {
+    "date": "11 August",
+    "supplier": "Delta Inc",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R30364454",
+    "stock_level": 1225
+  },
+  {
+    "date": "12 August",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R21432787",
+    "stock_level": 1125
+  },
+  {
+    "date": "13 August",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R91378577",
+    "stock_level": 1075
+  },
+  {
+    "date": "14 August",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R80138498",
+    "stock_level": 1175
+  },
+  {
+    "date": "15 August",
+    "supplier": "Delta Inc",
+    "quantity": 200,
+    "direction": "out",
+    "record_id": "R49910061",
+    "stock_level": 975
+  },
+  {
+    "date": "16 August",
+    "supplier": "Meridian Supplies",
+    "quantity": 200,
+    "direction": "out",
+    "record_id": "R86320155",
+    "stock_level": 775
+  },
+  {
+    "date": "17 August",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R37888820",
+    "stock_level": 825
+  },
+  {
+    "date": "18 August",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R98641164",
+    "stock_level": 725
+  },
+  {
+    "date": "19 August",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R33328859",
+    "stock_level": 825
+  },
+  {
+    "date": "20 August",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R10359129",
+    "stock_level": 875
+  },
+  {
+    "date": "21 August",
+    "supplier": "Delta Inc",
+    "quantity": 200,
+    "direction": "out",
+    "record_id": "R49092160",
+    "stock_level": 675
+  },
+  {
+    "date": "22 August",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R47945817",
+    "stock_level": 575
+  },
+  {
+    "date": "23 August",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R19553585",
+    "stock_level": 475
+  },
+  {
+    "date": "24 August",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R93893865",
+    "stock_level": 375
+  },
+  {
+    "date": "25 August",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R67061186",
+    "stock_level": 425
+  },
+  {
+    "date": "26 August",
+    "supplier": "Meridian Supplies",
+    "quantity": 450,
+    "direction": "in",
+    "record_id": "R96924061",
+    "stock_level": 875
+  },
+  {
+    "date": "27 August",
+    "supplier": "Alpha Corp",
+    "quantity": 150,
+    "direction": "in",
+    "record_id": "R19584466",
+    "stock_level": 1025
+  },
+  {
+    "date": "28 August",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R89865458",
+    "stock_level": 925
+  },
+  {
+    "date": "29 August",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R68942178",
+    "stock_level": 825
+  },
+  {
+    "date": "30 August",
+    "supplier": "Meridian Supplies",
+    "quantity": 200,
+    "direction": "out",
+    "record_id": "R64023778",
+    "stock_level": 625
+  },
+  {
+    "date": "31 August",
+    "supplier": "Omega Logistics",
+    "quantity": 450,
+    "direction": "out",
+    "record_id": "R68755000",
+    "stock_level": 175
+  },
+  {
+    "date": "01 September",
+    "supplier": "Meridian Supplies",
+    "quantity": 450,
+    "direction": "in",
+    "record_id": "R67985905",
+    "stock_level": 625
+  },
+  {
+    "date": "02 September",
+    "supplier": "Alpha Corp",
+    "quantity": 150,
+    "direction": "out",
+    "record_id": "R13471527",
+    "stock_level": 475
+  },
+  {
+    "date": "03 September",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R46173157",
+    "stock_level": 575
+  },
+  {
+    "date": "04 September",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R73149551",
+    "stock_level": 625
+  },
+  {
+    "date": "05 September",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R47333543",
+    "stock_level": 575
+  },
+  {
+    "date": "06 September",
+    "supplier": "Alpha Corp",
+    "quantity": 450,
+    "direction": "out",
+    "record_id": "R95199362",
+    "stock_level": 125
+  },
+  {
+    "date": "07 September",
+    "supplier": "Delta Inc",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R56702542",
+    "stock_level": 75
+  },
+  {
+    "date": "08 September",
+    "supplier": "Delta Inc",
+    "quantity": 37,
+    "direction": "out",
+    "record_id": "R99943797",
+    "stock_level": 38
+  },
+  {
+    "date": "09 September",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R54265498",
+    "stock_level": 138
+  },
+  {
+    "date": "10 September",
+    "supplier": "Delta Inc",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R48683937",
+    "stock_level": 88
+  },
+  {
+    "date": "11 September",
+    "supplier": "Alpha Corp",
+    "quantity": 200,
+    "direction": "in",
+    "record_id": "R71045700",
+    "stock_level": 288
+  },
+  {
+    "date": "12 September",
+    "supplier": "Meridian Supplies",
+    "quantity": 150,
+    "direction": "out",
+    "record_id": "R53389073",
+    "stock_level": 138
+  },
+  {
+    "date": "13 September",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R79067939",
+    "stock_level": 38
+  },
+  {
+    "date": "14 September",
+    "supplier": "Meridian Supplies",
+    "quantity": 19,
+    "direction": "out",
+    "record_id": "R65465150",
+    "stock_level": 19
+  },
+  {
+    "date": "15 September",
+    "supplier": "Meridian Supplies",
+    "quantity": 9,
+    "direction": "out",
+    "record_id": "R93568503",
+    "stock_level": 10
+  },
+  {
+    "date": "16 September",
+    "supplier": "Delta Inc",
+    "quantity": 5,
+    "direction": "out",
+    "record_id": "R16927215",
+    "stock_level": 5
+  },
+  {
+    "date": "17 September",
+    "supplier": "Alpha Corp",
+    "quantity": 150,
+    "direction": "in",
+    "record_id": "R48658617",
+    "stock_level": 155
+  },
+  {
+    "date": "18 September",
+    "supplier": "Delta Inc",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R26297533",
+    "stock_level": 105
+  },
+  {
+    "date": "19 September",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R31257157",
+    "stock_level": 155
+  },
+  {
+    "date": "20 September",
+    "supplier": "Omega Logistics",
+    "quantity": 450,
+    "direction": "in",
+    "record_id": "R84121929",
+    "stock_level": 605
+  },
+  {
+    "date": "21 September",
+    "supplier": "Delta Inc",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R25228493",
+    "stock_level": 655
+  },
+  {
+    "date": "22 September",
+    "supplier": "Delta Inc",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R76890827",
+    "stock_level": 705
+  },
+  {
+    "date": "23 September",
+    "supplier": "Alpha Corp",
+    "quantity": 150,
+    "direction": "out",
+    "record_id": "R65766169",
+    "stock_level": 555
+  },
+  {
+    "date": "24 September",
+    "supplier": "Delta Inc",
+    "quantity": 200,
+    "direction": "in",
+    "record_id": "R71308842",
+    "stock_level": 755
+  },
+  {
+    "date": "25 September",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R35583290",
+    "stock_level": 655
+  },
+  {
+    "date": "26 September",
+    "supplier": "Meridian Supplies",
+    "quantity": 450,
+    "direction": "in",
+    "record_id": "R19369750",
+    "stock_level": 1105
+  },
+  {
+    "date": "27 September",
+    "supplier": "Omega Logistics",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R55617282",
+    "stock_level": 1005
+  },
+  {
+    "date": "28 September",
+    "supplier": "Meridian Supplies",
+    "quantity": 150,
+    "direction": "in",
+    "record_id": "R47962005",
+    "stock_level": 1155
+  },
+  {
+    "date": "29 September",
+    "supplier": "Alpha Corp",
+    "quantity": 150,
+    "direction": "out",
+    "record_id": "R29944139",
+    "stock_level": 1005
+  },
+  {
+    "date": "30 September",
+    "supplier": "Delta Inc",
+    "quantity": 450,
+    "direction": "out",
+    "record_id": "R56321751",
+    "stock_level": 555
+  },
+  {
+    "date": "01 October",
+    "supplier": "Omega Logistics",
+    "quantity": 450,
+    "direction": "out",
+    "record_id": "R71115319",
+    "stock_level": 105
+  },
+  {
+    "date": "02 October",
+    "supplier": "Omega Logistics",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R42051937",
+    "stock_level": 205
+  },
+  {
+    "date": "03 October",
+    "supplier": "Meridian Supplies",
+    "quantity": 200,
+    "direction": "in",
+    "record_id": "R65133300",
+    "stock_level": 405
+  },
+  {
+    "date": "04 October",
+    "supplier": "Meridian Supplies",
+    "quantity": 150,
+    "direction": "out",
+    "record_id": "R61167978",
+    "stock_level": 255
+  },
+  {
+    "date": "05 October",
+    "supplier": "Delta Inc",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R76481885",
+    "stock_level": 305
+  },
+  {
+    "date": "06 October",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R23470708",
+    "stock_level": 205
+  },
+  {
+    "date": "07 October",
+    "supplier": "Delta Inc",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R12059919",
+    "stock_level": 155
+  },
+  {
+    "date": "08 October",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R97883261",
+    "stock_level": 55
+  },
+  {
+    "date": "09 October",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R45570755",
+    "stock_level": 5
+  },
+  {
+    "date": "10 October",
+    "supplier": "Omega Logistics",
+    "quantity": 2,
+    "direction": "out",
+    "record_id": "R97219599",
+    "stock_level": 3
+  },
+  {
+    "date": "11 October",
+    "supplier": "Meridian Supplies",
+    "quantity": 1,
+    "direction": "out",
+    "record_id": "R81621574",
+    "stock_level": 2
+  },
+  {
+    "date": "12 October",
+    "supplier": "Delta Inc",
+    "quantity": 1,
+    "direction": "out",
+    "record_id": "R82613940",
+    "stock_level": 1
+  },
+  {
+    "date": "13 October",
+    "supplier": "Meridian Supplies",
+    "quantity": 450,
+    "direction": "in",
+    "record_id": "R41510328",
+    "stock_level": 451
+  },
+  {
+    "date": "14 October",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R40532691",
+    "stock_level": 401
+  },
+  {
+    "date": "15 October",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R23212812",
+    "stock_level": 351
+  },
+  {
+    "date": "16 October",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R69549527",
+    "stock_level": 401
+  },
+  {
+    "date": "17 October",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R13885234",
+    "stock_level": 351
+  },
+  {
+    "date": "18 October",
+    "supplier": "Meridian Supplies",
+    "quantity": 150,
+    "direction": "in",
+    "record_id": "R49375156",
+    "stock_level": 501
+  },
+  {
+    "date": "19 October",
+    "supplier": "Omega Logistics",
+    "quantity": 150,
+    "direction": "out",
+    "record_id": "R29538047",
+    "stock_level": 351
+  },
+  {
+    "date": "20 October",
+    "supplier": "Alpha Corp",
+    "quantity": 175,
+    "direction": "out",
+    "record_id": "R85957578",
+    "stock_level": 176
+  },
+  {
+    "date": "21 October",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R32814819",
+    "stock_level": 276
+  },
+  {
+    "date": "22 October",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R93176117",
+    "stock_level": 226
+  },
+  {
+    "date": "23 October",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R88270025",
+    "stock_level": 126
+  },
+  {
+    "date": "24 October",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R95618110",
+    "stock_level": 26
+  },
+  {
+    "date": "25 October",
+    "supplier": "Omega Logistics",
+    "quantity": 13,
+    "direction": "out",
+    "record_id": "R99501846",
+    "stock_level": 13
+  },
+  {
+    "date": "26 October",
+    "supplier": "Meridian Supplies",
+    "quantity": 6,
+    "direction": "out",
+    "record_id": "R48605268",
+    "stock_level": 7
+  },
+  {
+    "date": "27 October",
+    "supplier": "Alpha Corp",
+    "quantity": 450,
+    "direction": "in",
+    "record_id": "R19913576",
+    "stock_level": 457
+  },
+  {
+    "date": "28 October",
+    "supplier": "Delta Inc",
+    "quantity": 150,
+    "direction": "out",
+    "record_id": "R95756900",
+    "stock_level": 307
+  },
+  {
+    "date": "29 October",
+    "supplier": "Delta Inc",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R71315464",
+    "stock_level": 257
+  },
+  {
+    "date": "30 October",
+    "supplier": "Omega Logistics",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R74855088",
+    "stock_level": 157
+  },
+  {
+    "date": "31 October",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R86762164",
+    "stock_level": 57
+  },
+  {
+    "date": "01 November",
+    "supplier": "Omega Logistics",
+    "quantity": 28,
+    "direction": "out",
+    "record_id": "R49625201",
+    "stock_level": 29
+  },
+  {
+    "date": "02 November",
+    "supplier": "Meridian Supplies",
+    "quantity": 14,
+    "direction": "out",
+    "record_id": "R46840133",
+    "stock_level": 15
+  },
+  {
+    "date": "03 November",
+    "supplier": "Meridian Supplies",
+    "quantity": 450,
+    "direction": "in",
+    "record_id": "R91390501",
+    "stock_level": 465
+  },
+  {
+    "date": "04 November",
+    "supplier": "Alpha Corp",
+    "quantity": 200,
+    "direction": "out",
+    "record_id": "R40885967",
+    "stock_level": 265
+  },
+  {
+    "date": "05 November",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R39394291",
+    "stock_level": 165
+  },
+  {
+    "date": "06 November",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R98473848",
+    "stock_level": 65
+  },
+  {
+    "date": "07 November",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R94322033",
+    "stock_level": 165
+  },
+  {
+    "date": "08 November",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R51464269",
+    "stock_level": 215
+  },
+  {
+    "date": "09 November",
+    "supplier": "Delta Inc",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R27637794",
+    "stock_level": 165
+  },
+  {
+    "date": "10 November",
+    "supplier": "Meridian Supplies",
+    "quantity": 150,
+    "direction": "out",
+    "record_id": "R65767881",
+    "stock_level": 15
+  },
+  {
+    "date": "11 November",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R82398083",
+    "stock_level": 115
+  },
+  {
+    "date": "12 November",
+    "supplier": "Omega Logistics",
+    "quantity": 57,
+    "direction": "out",
+    "record_id": "R32084778",
+    "stock_level": 58
+  },
+  {
+    "date": "13 November",
+    "supplier": "Omega Logistics",
+    "quantity": 29,
+    "direction": "out",
+    "record_id": "R49613214",
+    "stock_level": 29
+  },
+  {
+    "date": "14 November",
+    "supplier": "Alpha Corp",
+    "quantity": 14,
+    "direction": "out",
+    "record_id": "R25457816",
+    "stock_level": 15
+  },
+  {
+    "date": "15 November",
+    "supplier": "Delta Inc",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R40281491",
+    "stock_level": 65
+  },
+  {
+    "date": "16 November",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R84801233",
+    "stock_level": 15
+  },
+  {
+    "date": "17 November",
+    "supplier": "Omega Logistics",
+    "quantity": 7,
+    "direction": "out",
+    "record_id": "R11868130",
+    "stock_level": 8
+  },
+  {
+    "date": "18 November",
+    "supplier": "Omega Logistics",
+    "quantity": 450,
+    "direction": "in",
+    "record_id": "R71040347",
+    "stock_level": 458
+  },
+  {
+    "date": "19 November",
+    "supplier": "Omega Logistics",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R88458327",
+    "stock_level": 408
+  },
+  {
+    "date": "20 November",
+    "supplier": "Delta Inc",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R24541967",
+    "stock_level": 308
+  },
+  {
+    "date": "21 November",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R13358751",
+    "stock_level": 208
+  },
+  {
+    "date": "22 November",
+    "supplier": "Meridian Supplies",
+    "quantity": 104,
+    "direction": "out",
+    "record_id": "R91883846",
+    "stock_level": 104
+  },
+  {
+    "date": "23 November",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R95282470",
+    "stock_level": 154
+  },
+  {
+    "date": "24 November",
+    "supplier": "Delta Inc",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R97139443",
+    "stock_level": 104
+  },
+  {
+    "date": "25 November",
+    "supplier": "Delta Inc",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R16086345",
+    "stock_level": 154
+  },
+  {
+    "date": "26 November",
+    "supplier": "Meridian Supplies",
+    "quantity": 150,
+    "direction": "out",
+    "record_id": "R25585427",
+    "stock_level": 4
+  },
+  {
+    "date": "27 November",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R62163160",
+    "stock_level": 104
+  },
+  {
+    "date": "28 November",
+    "supplier": "Delta Inc",
+    "quantity": 52,
+    "direction": "out",
+    "record_id": "R88831486",
+    "stock_level": 52
+  },
+  {
+    "date": "29 November",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R65684858",
+    "stock_level": 102
+  },
+  {
+    "date": "30 November",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "out",
+    "record_id": "R92631441",
+    "stock_level": 52
+  },
+  {
+    "date": "01 December",
+    "supplier": "Delta Inc",
+    "quantity": 150,
+    "direction": "in",
+    "record_id": "R59731689",
+    "stock_level": 202
+  },
+  {
+    "date": "02 December",
+    "supplier": "Alpha Corp",
+    "quantity": 200,
+    "direction": "out",
+    "record_id": "R41690501",
+    "stock_level": 2
+  },
+  {
+    "date": "03 December",
+    "supplier": "Omega Logistics",
+    "quantity": 1,
+    "direction": "out",
+    "record_id": "R83076970",
+    "stock_level": 1
+  },
+  {
+    "date": "04 December",
+    "supplier": "Alpha Corp",
+    "quantity": 150,
+    "direction": "in",
+    "record_id": "R63437398",
+    "stock_level": 151
+  },
+  {
+    "date": "05 December",
+    "supplier": "Omega Logistics",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R71031132",
+    "stock_level": 251
+  },
+  {
+    "date": "06 December",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R96128115",
+    "stock_level": 301
+  },
+  {
+    "date": "07 December",
+    "supplier": "Alpha Corp",
+    "quantity": 450,
+    "direction": "in",
+    "record_id": "R16788532",
+    "stock_level": 751
+  },
+  {
+    "date": "08 December",
+    "supplier": "Omega Logistics",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R85776373",
+    "stock_level": 851
+  },
+  {
+    "date": "09 December",
+    "supplier": "Alpha Corp",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R88703005",
+    "stock_level": 901
+  },
+  {
+    "date": "10 December",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R54098516",
+    "stock_level": 1001
+  },
+  {
+    "date": "11 December",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "in",
+    "record_id": "R47215199",
+    "stock_level": 1101
+  },
+  {
+    "date": "12 December",
+    "supplier": "Alpha Corp",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R33420607",
+    "stock_level": 1001
+  },
+  {
+    "date": "13 December",
+    "supplier": "Meridian Supplies",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R27690330",
+    "stock_level": 1051
+  },
+  {
+    "date": "14 December",
+    "supplier": "Meridian Supplies",
+    "quantity": 150,
+    "direction": "in",
+    "record_id": "R89034501",
+    "stock_level": 1201
+  },
+  {
+    "date": "15 December",
+    "supplier": "Omega Logistics",
+    "quantity": 50,
+    "direction": "in",
+    "record_id": "R45617024",
+    "stock_level": 1251
+  },
+  {
+    "date": "16 December",
+    "supplier": "Meridian Supplies",
+    "quantity": 100,
+    "direction": "out",
+    "record_id": "R80610004",
+    "stock_level": 1151
+  }
+]
