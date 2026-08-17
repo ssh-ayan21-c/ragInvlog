@@ -1,12 +1,10 @@
-# Project report — simple student-friendly summary
+# Project report 
 
 ## Quick results
 
 - Pronoun follow-up accuracy: baseline 0.01 → improved 1.00
 - Recall@1: baseline 0.59 → improved 1.00
 - Overall accuracy: baseline 0.59 → improved 1.00
-
-You can reproduce the run with:
 
 ```bash
 python dataset.py
@@ -44,5 +42,3 @@ If this were a real product, I'd switch to semantic embeddings (local sentence e
 	2. Compute and latency — expensive re-ranking or large cross-encoders are slow on limited hardware.
 
 ---
-
-If you want, I can make this even simpler (bullet-point answers for a presentation) or generate a short slide text. Tell me which style you prefer.
