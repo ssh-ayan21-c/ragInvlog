@@ -14,13 +14,13 @@ python eval.py
 python -m pytest test_retriever.py -q
 ```
 
-## What I changed (plain English)
+## What I changed
 
 The old retriever only looked at the last message in a conversation. So when someone asked "What was the stock level right after it?", the retriever had no idea what "it" meant and picked the wrong record.
 
 I changed the retriever to look at the whole conversation when building the query, so it can see the earlier message that names the item and date. I also added a small tweak that gives extra weight to numeric matches (like quantities), which helps pick the right record when several look similar.
 
-## Limitations (be honest)
+## Limitations 
 
 - This is a simple fix and works well for the small, synthetic data used here.
 - It depends on token overlap and exact numbers, so it may fail on typos, synonyms, or different date formats.
